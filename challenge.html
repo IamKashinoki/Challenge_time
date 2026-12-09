@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Challenge_Time — a fantasy character creator.">
+  <meta name="description" content="Challenge_Time — create a fantasy character and shape their story.">
   <title>Challenge_Time | Fantasy Character Creator</title>
   <link rel="stylesheet" href="challenge.css">
   <script src="challenge.js" defer></script>
@@ -17,17 +17,82 @@
   <main class="app-main">
     <section class="intro" aria-labelledby="page-title">
       <p class="eyebrow">Fantasy character creator</p>
-      <h1 id="page-title">Your story starts here.</h1>
-      <p>The foundation is ready. Character creation arrives in the next stage.</p>
+      <h1 id="page-title">Forge your challenger.</h1>
+      <p>Every legend begins with a name. Give yours a form, a nature and a gift.</p>
     </section>
 
-    <section id="app" class="app-panel" aria-label="Character creator">
-      <p class="placeholder">Character creator coming soon.</p>
+    <section class="creator-layout" aria-label="Character creation workspace">
+      <form class="app-panel character-form">
+        <div class="panel-heading">
+          <p class="eyebrow">Chapter I</p>
+          <h2>Character details</h2>
+          <p class="panel-description">Start with the foundations of your character.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="character-name">Character name</label>
+          <input id="character-name" name="name" type="text" placeholder="e.g. Arion Moonbrook" maxlength="40" autocomplete="off">
+        </div>
+
+        <div class="form-field">
+          <label for="character-species">Species</label>
+          <select id="character-species" name="species">
+            <option value="">Choose a species</option>
+            <option value="Elf">Elf</option>
+            <option value="Demon">Demon</option>
+            <option value="Centaur">Centaur</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="character-witchcraft">Magical ability</label>
+          <input id="character-witchcraft" name="witchcraft" type="text" placeholder="e.g. Fire magic" maxlength="60">
+          <small>What unusual power does your challenger possess?</small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="character-age">Age</label>
+            <input id="character-age" name="age" type="number" min="1" max="9999" value="20">
+          </div>
+          <div class="form-field">
+            <label for="character-eyes">Eye colour</label>
+            <select id="character-eyes" name="eyeColor">
+              <option value="Emerald">Emerald</option>
+              <option value="Azure">Azure</option>
+              <option value="Amber">Amber</option>
+              <option value="Silver">Silver</option>
+              <option value="Violet">Violet</option>
+              <option value="Crimson">Crimson</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="primary-button" type="button" disabled>Creation functionality — Stage 3</button>
+        <p class="form-note">This is the interface preview. Character creation will be activated in the next stage.</p>
+      </form>
+
+      <aside class="app-panel preview-panel" aria-labelledby="preview-title">
+        <div class="panel-heading">
+          <p class="eyebrow">Character dossier</p>
+          <h2 id="preview-title">The challenger</h2>
+        </div>
+        <div class="sigil" aria-hidden="true">✦</div>
+        <p class="preview-name">Unnamed challenger</p>
+        <p class="preview-species">Species not selected</p>
+        <div class="preview-divider"></div>
+        <dl class="preview-details">
+          <div><dt>Magical ability</dt><dd>Undiscovered</dd></div>
+          <div><dt>Age</dt><dd>20</dd></div>
+          <div><dt>Eye colour</dt><dd>Emerald</dd></div>
+        </dl>
+        <p class="preview-quote">“A new story is waiting to be written.”</p>
+      </aside>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Challenge_Time · Learning project</p>
+    <p>Challenge_Time · A fantasy character creator</p>
   </footer>
 </body>
 </html>
